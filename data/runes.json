@@ -1,6 +1,6 @@
 {
  "g": {
-  "svg": "<svg class=\"rune\" viewBox=\"-1 -1 12 22\" width=\"10.9\" height=\"20\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"5,1 5,19\"/><polyline points=\"5,2 9.5,8\"/></g><g fill=\"currentColor\"><circle cx=\"7.6\" cy=\"7.2\" r=\"1.4\"/></g></svg>",
+  "svg": "<svg class=\"rune\" viewBox=\"-1 -1 12 22\" width=\"10.9\" height=\"20\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"5,1 5,19\"/><polyline points=\"5,12 10,3\"/></g><g fill=\"currentColor\"><circle cx=\"7.4\" cy=\"3.1\" r=\"1.15\"/></g></svg>",
   "uni": "ᚵ",
   "name": "dotted kaun",
   "sound": "g",
